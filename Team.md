@@ -6,4 +6,8 @@
 * Алена Симонова ([@alenushkasim](https://github.com/alenushkasim))- QA
 ***
 ## Tools
-[Trello blackboard](https://trello.com/b/UwMBbou6/k-means-kannada)
+* [Trello blackboard](https://trello.com/b/UwMBbou6/k-means-kannada)
+* Play Framework
+* PostgreSQL
+* Ebean ORM
+* React
