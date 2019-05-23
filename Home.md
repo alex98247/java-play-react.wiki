@@ -4,4 +4,4 @@
 3. [Backend](https://github.com/alex98247/java-play-react/wiki/Backend)
 4. [Frontend](https://github.com/alex98247/java-play-react/wiki/Frontend)
 5. [Database](https://github.com/alex98247/java-play-react/wiki/Database)
-6. [Api](https://www.google.com)
+6. [Api](https://github.com/alex98247/java-play-react/wiki/Api)
