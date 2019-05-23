@@ -1,2 +1,2 @@
-![](https://pp.userapi.com/c850616/v850616910/127c81/ZqyMI_u6N0I.jpg)
+![](https://pp.userapi.com/c851128/v851128910/1297c9/k_cwmCeyp3w.jpg)
 On PostgreSQL
