@@ -4,3 +4,4 @@
 * History Service stores history of users actions, such as purchases.
 * WishList Servise helps buyers to store their wishes. In future, it can notify about promo.
 * Game Service store info about available games and give tools for updating it.
+* Claim Service is a tool for feedback.
