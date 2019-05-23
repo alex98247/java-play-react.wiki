@@ -1,5 +1,5 @@
 ## Table of contents
-1. [Team](https://www.google.com)
+1. [Team](https://github.com/alex98247/java-play-react/wiki/Team)
 2. [Task](https://www.google.com)
 3. [Backend](https://www.google.com)
 4. [Frontend](https://www.google.com)
