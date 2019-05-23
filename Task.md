@@ -2,7 +2,7 @@
 * Create Web app on Java, using Play Framework and React
 * Gain experience of teamwork, real requirements and production needings.
 ***
-##Functional
+## Functional
 * Flexibal interaction with games info.
 * Delineation of users rights: app has different users roles.
 * Possibility of registration users and login.
