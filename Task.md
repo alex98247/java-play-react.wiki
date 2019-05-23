@@ -1,25 +1,13 @@
-1. Оформление 
-  * в печатном виде (курсовой проект)
-  * требования к приложению 
-  * архитектура приложения:
-    а) схема базы данных
-    б) список компонентов
-    в) сценарии (положительные и негативные) 
-  * список выполненных задач
-2. Оформление кода согласно стеку технологий (Java, Play, React)
-3. Система контроля версий (Git)
-4. Отслеживание задач (Trello)
-5. Задание на курсовую:
-  - реализовать (переиспользовать) функциональность первого семестра
-  - контент (промоакции - игры, помеченные как промо, должны отображаться выше в результатах поиска, игры из wishlist должны выделяться в результатах поиска) 
-  - admin website (управление учетными данными и контентом)
-  - личный кабинет (история запросов, wishlist, форма обратной связи (с админом))
-  - REST API 
-  - документация
-  - защищенный доступ до API и вебсайтов
-  - валидация входных данных
-  - бизнес правила согласно заданию(wishlist, promo, feedback, что-то еще)
-  - тесты (unit, integration, functional) 
-  - аналитика и репортинг 
-6. Использование реальных данных (от 300 записей) 
-7. Еженедельное обсуждение проекта в Zoom 
+## Purposes
+* Create Web app on Java, using Play Framework and React
+* Gain experience of teamwork, real requirements and production needings.
+***
+##Functional
+* Flexibal interaction with games info.
+* Delineation of users rights: app has different users roles.
+* Possibility of registration users and login.
+* Users can add games in wishlist and edit it.
+* Games with promotion have a higher priority in gamelist.
+* Admins have instruments for respond to feedback.
+* App can be compiled on a server.
+* It has wide opportunities for development.
